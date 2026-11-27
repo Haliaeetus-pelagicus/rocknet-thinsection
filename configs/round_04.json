@@ -1,0 +1,23 @@
+{
+  "round": 4,
+  "command": "python -m src.train --out-dir d:\\大学\\0科研\\第4次训练 --epochs 12 --lr 2e-5 --balanced --rebalance-rare --focus-hard --focus-boost 3.8 --lambda-group 0.85 --lambda-hier 0.45 --lambda-top3 0.25 --lambda-top1 0.45 --lambda-pair 0.45 --lambda-gcons 0.3 --meta-group-w 1.4 --meta-sample-boost 1.1 --sed-group-w 1.5 --sed-lith-w 1.7 --sed-sample-boost 1.55 --sed-ckpt-w 0.5 --label-smoothing 0.02 --resume d:\\大学\\0科研\\第3次训练\\checkpoints\\best.pt",
+  "best_epoch": 11,
+  "image_size": null,
+  "n_train": 12516,
+  "n_val": 2493,
+  "n_test": 2529,
+  "best_val": {
+    "lithology_acc": 0.573606097071801,
+    "lithology_top3": 0.7749699157641395,
+    "group_acc": 0.8680304853590052,
+    "sed_lithology_acc": 0.7790849673202614,
+    "sed_n": 765,
+    "mineral_macro_f1": 0.6518794894218445,
+    "mineral_micro_f1": 0.7435119231960359,
+    "content_mae": 0.008495730734032862,
+    "mask_pixel_acc": 0.5606339902606203,
+    "n": 2493
+  },
+  "resume": "d:\\大学\\0科研\\第3次训练\\checkpoints\\best.pt",
+  "weight_file_in_this_archive": false
+}

@@ -1,0 +1,21 @@
+{
+  "round": 1,
+  "command": "python -m src.train --out-dir 第1次训练 --epochs 10 --lr 6e-5 --balanced --resume 训练集/outputs/checkpoints/best.pt",
+  "best_epoch": 10,
+  "image_size": null,
+  "n_train": 12300,
+  "n_val": 2601,
+  "n_test": 2637,
+  "best_val": {
+    "lithology_acc": 0.5528642829680892,
+    "lithology_top3": 0.7193387158785083,
+    "group_acc": 0.8665897731641676,
+    "mineral_macro_f1": 0.6550701260566711,
+    "mineral_micro_f1": 0.7168121267799724,
+    "content_mae": 0.008646378455771785,
+    "mask_pixel_acc": 0.5483218335683692,
+    "n": 2601
+  },
+  "resume": "d:\\大学\\0科研\\训练集\\outputs\\checkpoints\\best.pt",
+  "weight_file_in_this_archive": false
+}

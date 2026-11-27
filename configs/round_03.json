@@ -1,0 +1,24 @@
+{
+  "round": 3,
+  "command": "python -m src.train --out-dir 第3次训练 --epochs 12 --lr 2.5e-5 --balanced --rebalance-rare --focus-hard --lambda-group 0.85 --lambda-hier 0.45 --lambda-top3 0.25 --lambda-top1 0.45 --lambda-pair 0.4 --lambda-gcons 0.3 --meta-group-w 2.0 --label-smoothing 0.02 --resume 第2次训练/checkpoints/best.pt",
+  "best_epoch": 3,
+  "image_size": 256,
+  "n_train": 12516,
+  "n_val": 2493,
+  "n_test": 2529,
+  "best_val": {
+    "lithology_acc": 0.5679903730445247,
+    "lithology_top3": 0.7829923786602487,
+    "group_acc": 0.8828720417168071,
+    "mineral_macro_f1": 0.6538041830062866,
+    "mineral_micro_f1": 0.7317042762747787,
+    "content_mae": 0.008773153984555398,
+    "mask_pixel_acc": 0.5518556939900471,
+    "n": 2493
+  },
+  "resume": "d:\\大学\\0科研\\第2次训练\\checkpoints\\best.pt",
+  "weight_file_in_this_archive": true,
+  "parts": "weights/round03.pt.part*",
+  "sha256_file": "weights/ROUND03_SHA256.txt",
+  "note": "The metrics file does not store image_size. The checkpoint file stores image_size 256 and epoch 3."
+}

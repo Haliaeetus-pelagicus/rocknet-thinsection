@@ -1,0 +1,27 @@
+{
+  "round": 6,
+  "command": "python -m src.train --out-dir 第6次训练 --epochs 16 --batch-size 16 --image-size 384 --lr 1.2e-5 --balanced --rebalance-rare --focus-hard --focus-boost 4.0 --use-all-labeled --val-frac 0.08 --use-arcface --arcface-s 16 --arcface-m 0.15 --lambda-pair-head 0.55 --pair-rerank-gap 0.18 --seg-size 160 --ema-decay 0.999 --use-checkpoint --lambda-group 0.8 --lambda-hier 0.45 --lambda-top3 0.45 --lambda-top1 0.75 --lambda-pair 0.65 --lambda-gcons 0.3 --lambda-mlith 0.35 --lambda-mlith-decode 0.3 --pair-margin 0.65 --top1-margin 0.3 --focal-gamma 1.0 --sed-group-w 1.2 --sed-lith-w 1.35 --sed-sample-boost 1.25 --ign-lith-w 1.45 --ign-sample-boost 1.4 --meta-group-w 1.25 --meta-lith-w 1.45 --meta-sample-boost 1.25 --backbone-lr-mult 0.25 --label-smoothing 0.0 --resume 第5次训练/checkpoints/best.pt",
+  "best_epoch": 15,
+  "image_size": 384,
+  "n_train": 16130,
+  "n_val": 1408,
+  "n_test": 1408,
+  "best_val": {
+    "lithology_acc": 0.9786931818181818,
+    "lithology_top3": 0.9985795454545454,
+    "group_acc": 1.0,
+    "sed_lithology_acc": 0.9891304347826086,
+    "sed_n": 368,
+    "ign_lithology_acc": 0.9653846153846154,
+    "ign_n": 520,
+    "meta_lithology_acc": 0.9846153846153847,
+    "meta_n": 520,
+    "mineral_macro_f1": 0.9426039457321167,
+    "mineral_micro_f1": 0.8439099892844386,
+    "content_mae": 0.0032157787093389993,
+    "mask_pixel_acc": 0.6785630106248639,
+    "n": 1408
+  },
+  "resume": "d:\\大学\\0科研\\第5次训练\\checkpoints\\best.pt",
+  "weight_file_in_this_archive": false
+}

@@ -1,0 +1,19 @@
+{
+  "role": "Checkpoint resumed by stage 1.",
+  "epochs": 12,
+  "best_epoch": 12,
+  "n_train": 12300,
+  "n_val": 2601,
+  "n_test": 2637,
+  "best_val": {
+    "lithology_acc": 0.518646674356017,
+    "lithology_top3": 0.7039600153787005,
+    "group_acc": 0.8577470203767782,
+    "mineral_macro_f1": 0.6489103436470032,
+    "mineral_micro_f1": 0.7039229790294914,
+    "content_mae": 0.009157139203551103,
+    "mask_pixel_acc": 0.5369643607720739,
+    "n": 2601
+  },
+  "parts": "weights/baseline.pt.part*"
+}
